@@ -1,5 +1,7 @@
 # RICAMBIO — landing page
 
+**Live:** https://hamaratlabs.com/okul-projeleri/ricambio/ · Platform prototype: https://hamaratlabs.com/okul-projeleri/ricambio/app/ ([source](https://github.com/hamarat52/ricambio-platform)) · School project by [HamaratLabs](https://hamaratlabs.com/okul-projeleri)
+
 A single-page, scroll-driven 3D story for RICAMBIO (working name): the shared library of verified 3D files for discontinued, non-safety plastic parts of classic cars, and the print shop that makes them real.
 
 Scrolling plays the whole system: a vent clip snaps, the search fails, the owner asks, someone in Torino scans the same part, the file lands with a sparkle, it is checked, printed and shipped, it clicks into place, the owner's "Fits" ranks it higher, someone in Ankara prints it at home, and the library grows.
